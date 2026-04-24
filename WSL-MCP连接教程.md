@@ -166,13 +166,13 @@ wsl -d Ubuntu-22.04 -- bash -c 'cp "/mnt/e/teamhelper/开放平台&网关体系�
 
 | Windows 路径 | WSL 内访问路径 |
 |-------------|--------------|
-| `C:\Users\siyuanzhong` | `/mnt/c/Users/siyuanzhong` |
-| `E:\teamhelper` | `/mnt/e/teamhelper` |
-| WSL 用户主目录 | `/home/siyuanzhong` |
+| `C:\Users\xxx` | `/mnt/c/Users/xxx` |
+| `E:\xxx` | `/mnt/e/xxx` |
+| WSL 用户主目录 | `/home/xxx` |
 
 ```bash
 # 在 WSL 内访问 Windows 盘符
-wsl -d Ubuntu-22.04 -- ls /mnt/e/teamhelper/
+wsl -d Ubuntu-22.04 -- ls /mnt/e/xxxx/
 
 # 查看 WSL 当前工作目录下的文件
 wsl -d Ubuntu-22.04 -- ls -la ~/
