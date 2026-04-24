@@ -114,8 +114,8 @@ at unix:///var/run/docker.sock
 
 ```bash
 # 必须用 -u root 参数，否则普通用户无权执行 usermod
-wsl -d Ubuntu-22.04 -u root -- usermod -aG docker siyuanzhong
-# 将 siyuanzhong 替换为你的 WSL 用户名
+wsl -d Ubuntu-22.04 -u root -- usermod -aG docker xxx
+# 将 xxx 替换为你的 WSL 用户名
 ```
 
 **Step 2 — 完全重启 WSL 使组变更生效**
@@ -149,10 +149,10 @@ wsl -d Ubuntu-22.04 -- docker ps
 
 ```bash
 # 基本复制（文件名无特殊字符时）
-wsl -d Ubuntu-22.04 -- cp /mnt/e/teamhelper/file.md /home/siyuanzhong/
+wsl -d Ubuntu-22.04 -- cp /mnt/e/xxxx/file.md /home/xxxx/
 
 # 文件名含特殊字符（如 & 符号）时，必须用 bash -c + 单引号包裹
-wsl -d Ubuntu-22.04 -- bash -c 'cp "/mnt/e/teamhelper/开放平台&网关体系任务拆分--司源钟.md" "/home/siyuanzhong/"'
+wsl -d Ubuntu-22.04 -- bash -c 'cp "/mnt/e/teamhelper/xxxx.md" "/home/xxxx/"'
 ```
 
 **为什么要用 `bash -c`？**
@@ -247,11 +247,11 @@ wsl --set-default Ubuntu-22.04
 
 ```bash
 # 链式命令，使用 && 保证顺序和失败中断
-wsl -d Ubuntu-22.04 -- bash -c 'cd /home/siyuanzhong/project && git pull && docker compose up -d'
+wsl -d Ubuntu-22.04 -- bash -c 'cd /home/xxxx/project && git pull && docker compose up -d'
 
 # 需要输出中间结果时分开执行（Claude Code 会逐步调用）
-wsl -d Ubuntu-22.04 -- git -C /home/siyuanzhong/project status
-wsl -d Ubuntu-22.04 -- git -C /home/siyuanzhong/project pull
+wsl -d Ubuntu-22.04 -- git -C /home/xxx/project status
+wsl -d Ubuntu-22.04 -- git -C /home/xxx/project pull
 ```
 
 ---
