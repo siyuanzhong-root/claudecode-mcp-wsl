@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # WSL MCP Server 安装脚本
-# 在 WSL 终端中运行：bash /mnt/c/Users/司源钟/mcp-server/setup_wsl.sh
+# 在 WSL 终端中运行：bash /mnt/c/Users/xxx/mcp-server/setup_wsl.sh
 
 set -e
 
 SERVER_DIR="$HOME/mcp-server"
 SERVER_FILE="$SERVER_DIR/wsl_ops.py"
-WINDOWS_SRC="/mnt/c/Users/司源钟/mcp-server/wsl_ops.py"
+WINDOWS_SRC="/mnt/c/Users/xxx/mcp-server/wsl_ops.py"
 
 echo "=== WSL MCP Server 安装 ==="
 
